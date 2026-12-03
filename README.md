@@ -1,7 +1,7 @@
 # Exchanch - Конвертер Валют
 Мощное приложение для отслеживания и конвертации валют, криптовалют и товаров в реальном времени. Идеальный инструмент для путешественников, инвесторов и всех, кто работает с международными финансами.
 
-<img src="https://github.com/evilgen21/QuickRate/blob/main/1.png" width="220" height="420"> <img src="https://github.com/evilgen21/QuickRate/blob/main/2.png" width="220" height="420"> <img src="https://github.com/evilgen21/QuickRate/blob/main/3.png" width="220" height="420">
+<img src="https://github.com/evilgen21/QuickRate/blob/main/01_Обмен_валют.png" width="220" height="420"> <img src="https://github.com/evilgen21/QuickRate/blob/main/05_Виджеты.jpg" width="220" height="420"> <img src="https://github.com/evilgen21/QuickRate/blob/main/02_Курсы.png" width="220" height="420">
 
 🚀 Ключевые особенности:
 
